@@ -1,8 +1,13 @@
 import { NavigationContainer } from '@react-navigation/native';
 
+import { StackNavigation } from './src/navigation/StackNavigation'
+
 const App = () => {
   return (
-  <NavigationContainer>{/* Rest of your app code */}</NavigationContainer>
+<NavigationContainer>
+<StackNavigation/>
+</NavigationContainer>
+
   )
 }
 

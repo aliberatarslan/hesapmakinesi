@@ -31,4 +31,4 @@ backgroundColor:'#E9F5FF'
   )
 }
 
-export default StackNavigation
+export default StackNavigation;
